@@ -1,0 +1,302 @@
+[
+  {
+    "name": "iPhone 17 Pro Max",
+    "price": 25876000,
+    "rate": 2.9,
+    "imageUrl": "https://images.pexels.com/photos/14199143/pexels-photo-14199143.png?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "iPhone 17 Pro",
+    "price": 24500000,
+    "rate": 4,
+    "imageUrl": "https://images.pexels.com/photos/34624326/pexels-photo-34624326.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "iPhone 17",
+    "price": 36893000,
+    "rate": 2.5,
+    "imageUrl": "https://images.pexels.com/photos/34624326/pexels-photo-34624326.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Samsung Galaxy S25 Ultra",
+    "price": 22863000,
+    "rate": 3,
+    "imageUrl": "https://images.pexels.com/photos/30466757/pexels-photo-30466757.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Samsung Galaxy S25+",
+    "price": 38018000,
+    "rate": 0.4,
+    "imageUrl": "https://images.pexels.com/photos/30466757/pexels-photo-30466757.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Samsung Galaxy S25",
+    "price": 24033000,
+    "rate": 1.6,
+    "imageUrl": "https://images.pexels.com/photos/30466757/pexels-photo-30466757.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Google Pixel 10 Pro XL",
+    "price": 41945000,
+    "rate": 5,
+    "imageUrl": "https://images.pexels.com/photos/34069682/pexels-photo-34069682.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Google Pixel 10 Pro",
+    "price": 42767000,
+    "rate": 3.2,
+    "imageUrl": "https://images.pexels.com/photos/13590856/pexels-photo-13590856.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Google Pixel 10",
+    "price": 40531000,
+    "rate": 2.5,
+    "imageUrl": "https://images.pexels.com/photos/34148020/pexels-photo-34148020.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Xiaomi 15 Ultra",
+    "price": 33397000,
+    "rate": 0.2,
+    "imageUrl": "https://images.pexels.com/photos/34474114/pexels-photo-34474114.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Xiaomi 15 Pro",
+    "price": 37737000,
+    "rate": 0.5,
+    "imageUrl": "https://images.pexels.com/photos/18525574/pexels-photo-18525574.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "OnePlus 13",
+    "price": 14053000,
+    "rate": 1.9,
+    "imageUrl": "https://images.pexels.com/photos/35490407/pexels-photo-35490407.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "OPPO Find X8 Pro",
+    "price": 13991000,
+    "rate": 2,
+    "imageUrl": "https://images.pexels.com/photos/34143928/pexels-photo-34143928.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "vivo X200 Pro",
+    "price": 34765000,
+    "rate": 1.1,
+    "imageUrl": "https://images.pexels.com/photos/34558844/pexels-photo-34558844.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "ASUS ROG Phone 9",
+    "price": 21890000,
+    "rate": 4.6,
+    "imageUrl": "https://images.pexels.com/photos/34095517/pexels-photo-34095517.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Samsung Galaxy Z Fold 7",
+    "price": 37384000,
+    "rate": 3.1,
+    "imageUrl": "https://images.pexels.com/photos/4716356/pexels-photo-4716356.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Samsung Galaxy Z Flip 7",
+    "price": 14596000,
+    "rate": 3.6,
+    "imageUrl": "https://images.pexels.com/photos/4716356/pexels-photo-4716356.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Samsung Galaxy Tab S11 Ultra",
+    "price": 23316000,
+    "rate": 3.8,
+    "imageUrl": "https://images.pexels.com/photos/30466757/pexels-photo-30466757.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Samsung Galaxy Tab S11",
+    "price": 41931000,
+    "rate": 3.5,
+    "imageUrl": "https://images.pexels.com/photos/16149966/pexels-photo-16149966.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Samsung Galaxy Tab A11+",
+    "price": 5321000,
+    "rate": 3,
+    "imageUrl": "https://images.pexels.com/photos/16149966/pexels-photo-16149966.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "iPad Pro M4 (2025)",
+    "price": 26596000,
+    "rate": 0.7,
+    "imageUrl": "https://images.pexels.com/photos/28706026/pexels-photo-28706026.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "iPad Air M3",
+    "price": 22082000,
+    "rate": 2,
+    "imageUrl": "https://images.pexels.com/photos/6849081/pexels-photo-6849081.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Xiaomi Pad 7 Pro",
+    "price": 4348000,
+    "rate": 1.8,
+    "imageUrl": "https://images.pexels.com/photos/9422880/pexels-photo-9422880.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Lenovo Tab Extreme Gen 2",
+    "price": 44501000,
+    "rate": 0.5,
+    "imageUrl": "https://images.pexels.com/photos/33719893/pexels-photo-33719893.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Huawei MatePad Pro 14.2 (2025)",
+    "price": 28261000,
+    "rate": 4.7,
+    "imageUrl": "https://images.pexels.com/photos/28920286/pexels-photo-28920286.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Huawei MateBook Fold (tablet/laptop hybrid)",
+    "price": 37421000,
+    "rate": 2.9,
+    "imageUrl": "https://images.pexels.com/photos/33092502/pexels-photo-33092502.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "OnePlus Pad 2",
+    "price": 40498000,
+    "rate": 4.5,
+    "imageUrl": "https://images.pexels.com/photos/35686864/pexels-photo-35686864.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "OPPO Pad 3 Pro",
+    "price": 37555000,
+    "rate": 2.2,
+    "imageUrl": "https://images.pexels.com/photos/21424627/pexels-photo-21424627.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "vivo Pad 3",
+    "price": 3610000,
+    "rate": 4.5,
+    "imageUrl": "https://images.pexels.com/photos/34170919/pexels-photo-34170919.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "NVIDIA GeForce RTX 5090",
+    "price": 42389000,
+    "rate": 2.7,
+    "imageUrl": "https://images.pexels.com/photos/31854223/pexels-photo-31854223.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "NVIDIA GeForce RTX 5080",
+    "price": 44914000,
+    "rate": 3.8,
+    "imageUrl": "https://images.pexels.com/photos/2582937/pexels-photo-2582937.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "AMD Radeon RX 8900 XTX",
+    "price": 29890000,
+    "rate": 3.4,
+    "imageUrl": "https://images.pexels.com/photos/34027172/pexels-photo-34027172.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "AMD Radeon RX 8800 XT",
+    "price": 6809000,
+    "rate": 4.6,
+    "imageUrl": "https://images.pexels.com/photos/34027172/pexels-photo-34027172.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Intel Arc Battlemage B770",
+    "price": 5521000,
+    "rate": 1.3,
+    "imageUrl": "https://images.pexels.com/photos/343239/pexels-photo-343239.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "AMD Ryzen 9 9950X",
+    "price": 23481000,
+    "rate": 3.7,
+    "imageUrl": "https://images.pexels.com/photos/32300577/pexels-photo-32300577.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "AMD Ryzen 7 9700X",
+    "price": 8331000,
+    "rate": 2.3,
+    "imageUrl": "https://images.pexels.com/photos/32300577/pexels-photo-32300577.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Intel Core Ultra 9 290HX",
+    "price": 7060000,
+    "rate": 0.6,
+    "imageUrl": "https://images.pexels.com/photos/33829026/pexels-photo-33829026.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Intel Core Ultra 7 265K",
+    "price": 35344000,
+    "rate": 4.5,
+    "imageUrl": "https://images.pexels.com/photos/33829026/pexels-photo-33829026.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Apple M4 chip",
+    "price": 7593000,
+    "rate": 0.9,
+    "imageUrl": "https://images.pexels.com/photos/2380654/pexels-photo-2380654.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Apple M3 Ultra",
+    "price": 40017000,
+    "rate": 2.2,
+    "imageUrl": "https://images.pexels.com/photos/15493878/pexels-photo-15493878.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "DDR5 8000MHz RAM",
+    "price": 10448000,
+    "rate": 4,
+    "imageUrl": "https://images.pexels.com/photos/31993524/pexels-photo-31993524.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "PCIe 5.0 NVMe SSD Gen5",
+    "price": 38686000,
+    "rate": 0.2,
+    "imageUrl": "https://images.pexels.com/photos/35984425/pexels-photo-35984425.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Wi-Fi 7 PCIe Card",
+    "price": 34922000,
+    "rate": 0.7,
+    "imageUrl": "https://images.pexels.com/photos/32728404/pexels-photo-32728404.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "NZXT H9 Flow RGB (2025 case)",
+    "price": 43518000,
+    "rate": 3.7,
+    "imageUrl": "https://images.pexels.com/photos/424436/pexels-photo-424436.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Corsair iCUE LINK ecosystem",
+    "price": 4224000,
+    "rate": 2.2,
+    "imageUrl": "https://images.pexels.com/photos/4645507/pexels-photo-4645507.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "ASUS ROG Maximus Z890 motherboard",
+    "price": 2723000,
+    "rate": 2,
+    "imageUrl": "https://images.pexels.com/photos/34095517/pexels-photo-34095517.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "MSI MEG X870E motherboard",
+    "price": 31049000,
+    "rate": 2.8,
+    "imageUrl": "https://images.pexels.com/photos/424436/pexels-photo-424436.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Liquid cooling AIO Gen 5 (360mm+)",
+    "price": 308000,
+    "rate": 1.9,
+    "imageUrl": "https://images.pexels.com/photos/33521638/pexels-photo-33521638.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "AI Mini PC (Intel Core Ultra series)",
+    "price": 18889000,
+    "rate": 0.3,
+    "imageUrl": "https://images.pexels.com/photos/33829026/pexels-photo-33829026.jpeg?auto=compress&cs=tinysrgb&h=350"
+  },
+  {
+    "name": "Foldable OLED laptop displays (18-inch class)",
+    "price": 224000,
+    "rate": 0.4,
+    "imageUrl": "https://images.pexels.com/photos/11781473/pexels-photo-11781473.jpeg?auto=compress&cs=tinysrgb&h=350"
+  }
+]
